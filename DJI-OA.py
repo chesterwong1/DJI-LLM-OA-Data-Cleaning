@@ -497,7 +497,7 @@ PROMPT_BRAND_ONLY = r"""
 # 🔵 基础设置
 # ==========================================
 API_KEY = os.environ.get("ONE_API_KEY", "sk-O00000000000000000000000000000000")
-BASE_URL = os.environ.get("ONE_API_URL", "https://ai.djicorp.com/ai/one-api/v1/chat/completions")
+BASE_URL = os.environ.get("ONE_API_URL", "https://ai.dji****.com/***/*****/**/****/**********")
 MODEL_NAME = os.environ.get("ONE_API_MODEL", "gemini-1.5-flash-preview")
 MAX_WORKERS = 10
 
